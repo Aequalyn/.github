@@ -1,6 +1,6 @@
 # Aequalyn
 
-An Arch-based Linux desktop for Hyprland, built around its own Quickshell shell. Colours
+An Arch-based Linux desktop for Hyprland, niri and labwc, built around its own Quickshell shell. Colours
 follow your wallpaper or a theme you pin, every part can be dressed, turned off or extended,
 and what the settings do is also a command you can script.
 
@@ -17,7 +17,6 @@ and what the settings do is also a command you can script.
 | [aequalyn](https://github.com/Aequalyn/aequalyn) | Core: the `aequalyn-*` commands, default configuration, migrations, `install.sh` |
 | [aequalyn-shell](https://github.com/Aequalyn/aequalyn-shell) | The desktop: bar, up to 16 docks, control center, Store, lock screen, launchers, file manager, desktop widgets and more than forty plugins |
 | [aequalyn-themes](https://github.com/Aequalyn/aequalyn-themes) | Themes: a palette with matching backgrounds, and wallpapers of their own |
-| [aequalyn-lockscreens](https://github.com/Aequalyn/aequalyn-lockscreens) | Login screens for SDDM |
 | [aequalyn-market](https://github.com/Aequalyn/aequalyn-market) | The Store's catalog of what others made, each reviewed and pinned to the commit that was checked |
 | [aequalyn-installer](https://github.com/Aequalyn/aequalyn-installer) | Guided installer with a reviewable `install.toml` |
 | [aequalyn-iso](https://github.com/Aequalyn/aequalyn-iso) | Live / install ISO builder |
