@@ -32,7 +32,7 @@ settings do is also a command you can script.
   surfaces, ornaments and window borders can move.
 - **A Control Center** with 41 pages and a search over all of them: screens, sound with an equaliser,
   printers, networks and VPN, start-up apps, updates with firmware, backup and more.
-- **95 themes,** or colours made from your wallpaper, on the shell, GTK and Qt apps, terminals,
+- **99 themes,** or colours made from your wallpaper, on the shell, GTK and Qt apps, terminals,
   browsers and the login screen.
 - **38 window layouts** and floating workspaces on Hyprland, columns on niri, windows that snap on labwc.
 - **Twelve languages:** English, Romanian, Dutch, French, Spanish, German, Portuguese, Polish,
