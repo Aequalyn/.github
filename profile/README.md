@@ -6,11 +6,13 @@ and what the settings do is also a command you can script.
 
 ![The Aequalyn desktop](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/desktop.jpg)
 
-| Control center | Theme picker |
+| Control Center | Theme picker |
 | --- | --- |
-| ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/control-center-bar.jpg) | ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/picker-themes-grid.jpg) |
+| ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/control-center.jpg) | ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/picker-themes-grid.jpg) |
 | **Store** | **Quick looks** |
 | ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/store-plugins.jpg) | ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/quick-looks-bar.jpg) |
+| **Aequalyn FM** | **Gaming console** |
+| ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/files.jpg) | ![](https://raw.githubusercontent.com/Aequalyn/aequalyn-shell/main/common/docs/screenshots/gaming-console.jpg) |
 
 | Repository | |
 | --- | --- |
